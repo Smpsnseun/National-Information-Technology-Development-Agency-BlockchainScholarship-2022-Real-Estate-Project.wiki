@@ -1,0 +1,3 @@
+Welcome to the National-Information-Technology-Development-Agency-Blockchain Scholarship-2022-Real-Estate-Project wiki!
+This is for the development of ProLOCK; an electronic directory and verification website built on blockchain technology, which lists real estate properties, real estate owners, and real estate agents in Rivers State.
+Hence, prospective clients can now easily verify real estate properties as no two person can lay claim to a single property on ProLOCK, since only one person owns and hold the script of ownership issued by ProLOCK which can be used to authenticate and verify owners of real estate properties on the blockchain ledger. 
